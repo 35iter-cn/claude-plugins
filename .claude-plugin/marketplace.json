@@ -1,0 +1,22 @@
+{
+  "name": "35iter-cn-claude-plugins",
+  "owner": {
+    "name": "manooog",
+    "email": "rxh12352@gmail.com"
+  },
+  "metadata": {
+    "description": "35iter CN curated Claude Code plugins",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "chime-io-notifier",
+      "source": {
+        "source": "npm",
+        "package": "@chime-io/plugin-claude"
+      },
+      "description": "Send Telegram notifications when Claude Code sessions complete, fail, or need approval",
+      "strict": true
+    }
+  ]
+}
